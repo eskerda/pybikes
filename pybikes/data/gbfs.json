@@ -1586,6 +1586,23 @@
             },
             "bbox": [[47.05, -1.90], [47.40, -1.30]],
             "feed_url": "https://api.voiapp.io/gbfs/fr/6bb6b5dc-1cda-4da7-9216-d3023a0bc54a/v2/421/gbfs.json"
+        },
+        {
+            "tag": "le-velo-star",
+            "meta": {
+                "latitude": 48.114167,
+                "longitude": -1.680833,
+                "city": "Rennes",
+                "name": "LE vélo Star",
+                "country": "FR",
+                "company": ["Keolis", "Rennes Metropole"],
+                "source": "https://transport.data.gouv.fr/datasets/velo-en-libre-service-du-star-au-standard-gbfs",
+                "license": {
+                    "name": "Open Data Commons Open Database License (ODbL)",
+                    "url": "http://opendatacommons.org/licenses/odbl/summary/"
+                }
+            },
+            "feed_url": "https://eu.ftp.opendatasoft.com/star/gbfs/gbfs.json"
         }
     ],
     "system": "gbfs",
