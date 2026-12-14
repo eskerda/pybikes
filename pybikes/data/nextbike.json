@@ -2009,7 +2009,7 @@
             "domain": "ma",
             "tag": "nextbike-bike-share-lanterna-croatia",
             "meta": {
-                "name": "BIKE SHARE LANTERNA(Croatia)",
+                "name": "BIKE SHARE LANTERNA",
                 "city": "Camp Lanterna",
                 "country": "HR",
                 "latitude": 45.298,
@@ -2032,7 +2032,7 @@
             "tag": "nextbike-bajk-trnavskej-zupy",
             "meta": {
                 "name": "Bajk Trnavskej \u017eupy",
-                "city": "Pie\u0161\u0165any - Vrbov\u00e9 - Krakovany - Trebatice",
+                "city": "Pie\u0161\u0165any",
                 "country": "SK",
                 "latitude": 48.5957,
                 "longitude": 17.7683
