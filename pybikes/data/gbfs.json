@@ -1603,6 +1603,21 @@
                 }
             },
             "feed_url": "https://eu.ftp.opendatasoft.com/star/gbfs/gbfs.json"
+        },
+        {
+            "tag": "biki",
+            "meta": {
+                "country": "ES",
+                "city": "Valladolid",
+                "name": "BIKI",
+                "latitude": 41.6522,
+                "longitude": -4.7243,
+                "company": [
+                    "Autobuses Urbanos de Valladolid S.A",
+                    "Lyft Inc."
+                ]
+            },
+            "feed_url": "https://valladolid.publicbikesystem.net/ube/gbfs/v1/"
         }
     ],
     "system": "gbfs",
