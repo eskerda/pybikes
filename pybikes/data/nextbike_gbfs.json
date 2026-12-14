@@ -18,6 +18,21 @@
                     "Projectes i Serveis de Mobilitat S.A"
                 ]
             }
+        },
+        {
+            "tag": "bizkaibizi",
+            "domain": "bw",
+            "meta": {
+                "latitude": 43.3092,
+                "longitude": -2.9880,
+                "city": "Bizkaia",
+                "name": "bizkaibizi",
+                "country": "ES",
+                "company": [
+                    "Nextbike GmbH",
+                    "UTE Bizkaibizi"
+                ]
+            }
         }
     ]
 }
