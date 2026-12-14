@@ -1973,17 +1973,6 @@
             }
         },
         {
-            "domain": "bk",
-            "tag": "nextbike-bizkaibizi-4-0",
-            "meta": {
-                "name": "bizkaibizi 4.0",
-                "city": "Bilbao (bk 4.0)",
-                "country": "ES",
-                "latitude": 43.2931,
-                "longitude": -2.98163
-            }
-        },
-        {
             "domain": "cx",
             "tag": "nextbike-korobajk-nomago-bikes",
             "meta": {
