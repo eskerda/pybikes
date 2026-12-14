@@ -2028,17 +2028,6 @@
             }
         },
         {
-            "domain": "xp",
-            "tag": "nextbike-malagabici",
-            "meta": {
-                "name": "M\u00e1lagaBici",
-                "city": "M\u00e1laga",
-                "country": "ES",
-                "latitude": 36.7197,
-                "longitude": -4.44511
-            }
-        },
-        {
             "domain": "zu",
             "tag": "nextbike-bajk-trnavskej-zupy",
             "meta": {
