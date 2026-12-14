@@ -25,7 +25,8 @@ class Mobhis(BikeShareSystem):
         data = scraper.request(self.feed_url)
 
         latlngs = re.findall(r'var marker = L\.marker\(\[(-?\d+\.\d+), (-?\d+\.\d+)\]', data)
-        infos = re.findall(r'marker.bindPopup\(\s*"(.*)"\s*\)', data)
+        infos = re.findall(r'marker\.bindPopup\((.*?)\)', data, re.S)
+        infos = map(lambda s: re.sub(r'["+]|\n\s*', '', s), infos)
         stations = zip(latlngs, infos)
         self.stations = list(map(lambda i: MobhisStation(*i), stations))
 
