@@ -1,5 +1,23 @@
 {
     "system": "nextbike_gbfs",
     "class": "NextbikeGbfs",
-    "instances": []
+    "instances": [
+        {
+            "tag": "ambici",
+            "domain": "bs",
+            "meta": {
+                "latitude": 41.3997,
+                "longitude": 2.1640,
+                "city": "Barcelona Area Metropolitana",
+                "name": "AMBici",
+                "country": "ES",
+                "company": [
+                    "Nextbike GmbH",
+                    "TIER Mobility SE",
+                    "Transports Metropolitans de Barcelona",
+                    "Projectes i Serveis de Mobilitat S.A"
+                ]
+            }
+        }
+    ]
 }
