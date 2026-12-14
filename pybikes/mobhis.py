@@ -28,7 +28,8 @@ class Mobhis(BikeShareSystem):
         infos = re.findall(r'marker\.bindPopup\((.*?)\)', data, re.S)
         infos = map(lambda s: re.sub(r'["+]|\n\s*', '', s), infos)
         stations = zip(latlngs, infos)
-        self.stations = list(map(lambda i: MobhisStation(*i), stations))
+        stations = list(map(lambda i: MobhisStation(*i), stations))
+        self.stations = stations
 
 
 class MobhisStation(BikeShareStation):
@@ -40,19 +41,23 @@ class MobhisStation(BikeShareStation):
         popup = html.fromstring(info)
         elems = popup.xpath('//text()')
 
+        name = elems.pop(0)
+        uid = re.search(r'^(E\d+)\s-', name).group(1)
+
+        self.name = name
         self.latitude = lat
         self.longitude = lng
 
         online = 'Estação offline' not in info
-        self.extra = {'online': online}
 
-        # in cascavel offline stations lack name and id
+        self.extra = {
+            'online': online,
+            'uid': uid,
+        }
+
         if not online:
-            self.name = None
             self.bikes, self.free = 0, 0
             return
-
-        self.name = elems.pop(0)
 
         fuzzle = " ".join(elems)
         bikes = re.findall(r'(\d+) bikes', fuzzle)
