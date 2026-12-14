@@ -113,7 +113,9 @@ class OtpStation(BikeShareStation):
             extra["slots"] = st["capacity"]
 
         if "rentalUris" in st and st["rentalUris"]:
-            extra["rental_uris"] = st["rentalUris"]
+            # XXX some rental uris come as None which break gbfs
+            extra["rental_uris"] = {k: v for k, v in st["rentalUris"].items() if v is not None}
+
 
         # XXX max int32, meaning always can be dropped, clamp it to 32
         free = st["availableSpaces"]["total"]
