@@ -840,28 +840,6 @@
             }
         },
         {
-            "domain": "ti",
-            "tag": "nextbike-olomouc",
-            "meta": {
-                "name": "nextbike Olomouc",
-                "city": "Olomouc",
-                "country": "CZ",
-                "latitude": 49.5929,
-                "longitude": 17.2459
-            }
-        },
-        {
-            "domain": "tk",
-            "tag": "nextbike-kladno",
-            "meta": {
-                "name": "nextbike Kladno",
-                "city": "Kladno",
-                "country": "CZ",
-                "latitude": 50.1435,
-                "longitude": 14.1082
-            }
-        },
-        {
             "domain": "dg",
             "tag": "nextbike-bielefeld",
             "city_uid": 16,
@@ -1380,16 +1358,6 @@
             }
         },
         {
-            "domain": "ni",
-            "tag": "nextbike-kolin",
-            "meta": {
-                "city": "Kol\u00edn",
-                "country": "CZ",
-                "latitude": 50.0269,
-                "longitude": 15.21
-            }
-        },
-        {
             "domain": "tu",
             "tag": "nextbike-trebic",
             "meta": {
@@ -1830,17 +1798,6 @@
             }
         },
         {
-            "domain": "rl",
-            "tag": "nextbike-roudnice-nad-labem",
-            "meta": {
-                "name": "nextbike Roudnice nad Labem",
-                "city": "Roudnice nad Labem",
-                "country": "CZ",
-                "latitude": 50.4235,
-                "longitude": 14.2571
-            }
-        },
-        {
             "domain": "tw",
             "tag": "nextbike-krnov",
             "meta": {
@@ -2036,6 +1993,50 @@
                 "country": "SK",
                 "latitude": 48.5957,
                 "longitude": 17.7683
+            }
+        },
+        {
+            "domain": "bk",
+            "tag": "nextbike-bizkaibizi-4-0",
+            "meta": {
+                "name": "bizkaibizi 4.0",
+                "city": "Bilbao (bk 4.0)",
+                "country": "ES",
+                "latitude": 43.2931,
+                "longitude": -2.98163
+            }
+        },
+        {
+            "domain": "cz",
+            "tag": "nextbike-prostejov",
+            "meta": {
+                "name": "nextbike Prost\u011bjov",
+                "city": "Prost\u011bjov",
+                "country": "CZ",
+                "latitude": 50.0219,
+                "longitude": 15.0952
+            }
+        },
+        {
+            "domain": "ip",
+            "tag": "nextbike-pribor",
+            "meta": {
+                "name": "nextbike P\u0159\u00edbor",
+                "city": "P\u0159\u00edbor",
+                "country": "CZ",
+                "latitude": 49.6413,
+                "longitude": 18.1457
+            }
+        },
+        {
+            "domain": "xp",
+            "tag": "nextbike-malagabici",
+            "meta": {
+                "name": "M\u00e1lagaBici",
+                "city": "M\u00e1laga",
+                "country": "ES",
+                "latitude": 36.7197,
+                "longitude": -4.44511
             }
         }
     ],
