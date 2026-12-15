@@ -18,6 +18,10 @@ ignored_domains = [
     "bs",
     "bw",
     "lt",
+    # 3 demo stations, malaga. Check back in some months
+    "xp",
+    # bizkaia 4.0 demo or some shit, one station
+    "bk",
 ]
 
 
