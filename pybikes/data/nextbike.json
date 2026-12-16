@@ -2016,6 +2016,28 @@
                 "latitude": 49.6413,
                 "longitude": 18.1457
             }
+        },
+        {
+            "domain": "jc",
+            "tag": "nextbike-novy-jicin",
+            "meta": {
+                "name": "nextbike Nov\u00fd Ji\u010d\u00edn",
+                "city": "Nov\u00fd Ji\u010d\u00edn",
+                "country": "CZ",
+                "latitude": 49.5955,
+                "longitude": 18.0109
+            }
+        },
+        {
+            "domain": "kn",
+            "tag": "nextbike-koprivnice",
+            "meta": {
+                "name": "nextbike Kop\u0159ivnice",
+                "city": "Kop\u0159ivnice",
+                "country": "CZ",
+                "latitude": 49.5968,
+                "longitude": 18.1461
+            }
         }
     ],
     "system": "nextbike",
