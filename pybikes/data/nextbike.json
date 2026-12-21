@@ -565,18 +565,6 @@
             }
         },
         {
-            "domain": "ak",
-            "tag": "bikekia-zilina",
-            "city_uid": 538,
-            "meta": {
-                "name": "BikeKia",
-                "city": "\u017dilina",
-                "country": "SK",
-                "latitude": 49.2217,
-                "longitude": 18.7572
-            }
-        },
-        {
             "domain": "wa",
             "tag": "nextbike-bonn",
             "meta": {
@@ -999,17 +987,6 @@
                 "country": "DE",
                 "latitude": 54.0961,
                 "longitude": 13.3787
-            }
-        },
-        {
-            "domain": "tf",
-            "tag": "nextbike-dvur-kralove",
-            "meta": {
-                "name": "nextbike Dv\u016fr Kr\u00e1lov\u00e9",
-                "city": "Dv\u016fr Kr\u00e1lov\u00e9",
-                "country": "CZ",
-                "latitude": 50.4278,
-                "longitude": 15.8162
             }
         },
         {
@@ -1765,28 +1742,6 @@
             }
         },
         {
-            "domain": "lb",
-            "tag": "nextbike-lipnik-nad-becvou",
-            "meta": {
-                "name": "nextbike Lipn\u00edk nad Be\u010dvou",
-                "city": "Lipn\u00edk nad Be\u010dvou",
-                "country": "CZ",
-                "latitude": 49.527,
-                "longitude": 17.5874
-            }
-        },
-        {
-            "domain": "na",
-            "tag": "nextbike-hranice",
-            "meta": {
-                "name": "nextbike Hranice",
-                "city": "Hranice",
-                "country": "CZ",
-                "latitude": 49.5566,
-                "longitude": 17.7332
-            }
-        },
-        {
             "domain": "ot",
             "tag": "nextbike-otrokovice",
             "meta": {
@@ -1875,17 +1830,6 @@
             }
         },
         {
-            "domain": "nl",
-            "tag": "nextbike-litovel",
-            "meta": {
-                "name": "nextbike Litovel",
-                "city": "Litovel",
-                "country": "CZ",
-                "latitude": 49.6999,
-                "longitude": 17.0788
-            }
-        },
-        {
             "domain": "cg",
             "tag": "nextbike-grad-velika-gorica-croatia",
             "meta": {
@@ -1894,17 +1838,6 @@
                 "country": "HR",
                 "latitude": 45.7119,
                 "longitude": 16.0689
-            }
-        },
-        {
-            "domain": "nu",
-            "tag": "nextbike-unicov",
-            "meta": {
-                "name": "nextbike Uni\u010dov",
-                "city": "Uni\u010dov",
-                "country": "CZ",
-                "latitude": 49.7708,
-                "longitude": 17.1164
             }
         },
         {
