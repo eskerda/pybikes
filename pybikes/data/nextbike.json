@@ -507,18 +507,6 @@
             }
         },
         {
-            "domain": "bj",
-            "tag": "bl-bike-banja-luka",
-            "city_uid": 494,
-            "meta": {
-                "name": "BL bike",
-                "city": "Banja Luka",
-                "country": "BA",
-                "latitude": 44.775,
-                "longitude": 17.1994
-            }
-        },
-        {
             "domain": "sn",
             "tag": "santander-monchengladbach",
             "city_uid": 530,
